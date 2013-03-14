@@ -1,17 +1,15 @@
-
-= Welcome to the tATAmI project wiki =
+= Welcome to the AmIciTy-Grph project wiki =
 
 
 == About this project ==
 
-// TODO
+Part of the AmIciTy initiative, this project attemps to create a framework using graphs for context-aware, user-friendly applications. 
 
 
 == Project progress ==
 
-* [[changelog-PC | changelog]] for the -PC project.
-* [[project-plan | future developments of the project]]
-* the old [[issues-bugs-comments]] file - to be replaced by the issue tracker.
+* [[status.changelog | changelog]] for the project.
+* [[status.project-plan | future developments of the project]]
 
 
 == Development ==
@@ -21,5 +19,5 @@
 
 == Usage ==
 
-* [[git | information on this repository]].
-* [[running]] the project
+* [[usage.git | information on this repository]].
+* [[usage.running]] the project
