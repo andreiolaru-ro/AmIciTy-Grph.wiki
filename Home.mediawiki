@@ -26,7 +26,7 @@ Part of the AmIciTy initiative, this project attemps to create a framework using
 == Development ==
 
 * [[dev.home | Developers: go here]].
-* [https://github.com/andreiolaru-ro/net.xqhs/wiki git information]
+* [https://github.com/andreiolaru-ro/net.xqhs/wiki git information]  (on the <tt>net.xqhs</tt> wiki)
 
 
 == Usage ==
