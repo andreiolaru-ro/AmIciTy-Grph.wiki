@@ -1,0 +1,25 @@
+
+= Welcome to the tATAmI project wiki =
+
+
+== About this project ==
+
+// TODO
+
+
+== Project progress ==
+
+* [[changelog-PC | changelog]] for the -PC project.
+* [[project-plan | future developments of the project]]
+* the old [[issues-bugs-comments]] file - to be replaced by the issue tracker.
+
+
+== Development ==
+
+[[dev.home | Developers: go here]].
+
+
+== Usage ==
+
+* [[git | information on this repository]].
+* [[running]] the project
