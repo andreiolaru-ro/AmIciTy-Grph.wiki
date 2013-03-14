@@ -1,13 +1,13 @@
 <!-- ---------------------------------------------
-Copyright (C) 2013 Andrei Olaru, Marius-Tudor Benea, Nguyen Thi Thuy Nga, Amal El Fallah Seghrouchni, Cedric Herpson.
+Copyright (C) 2013 Andrei Olaru and contributors (see AUTHORS).
 
-This file is part of tATAmI-PC.
+This file is part of AmIciTy-Grph.
 
-tATAmI-PC is free software: you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or any later version.
+AmIciTy-Grph is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or any later version.
 
-tATAmI-PC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU Lesser General Public License for more details.
+AmIciTy-Grph is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
 
-You should have received a copy of the GNU Lesser General Public License along with tATAmI-PC.  If not, see <http://www.gnu.org/licenses/>.
+You should have received a copy of the GNU General Public License along with AmIciTy-Grph.  If not, see <http://www.gnu.org/licenses/>.
 --------------------------------------------- -->
 ''This file is in mediawiki [https://www.mediawiki.org/wiki/Help:Formatting syntax]''
 
@@ -23,10 +23,9 @@ For an agreeable development experience, it would be best for all contributors t
 ** including WikiText.
 * EGit - the plugin for Git [http://download.eclipse.org/egit/updates Update site] [http://www.eclipse.org/egit/download/ Web page].
 * Copyright Wizard - utility to place licenses in files [http://www.wdev91.com/update/ Update site] [http://www.wdev91.com/?p=cpw_ins Web page].
-* <nowiki>[recommended]</nowiki> A word wrap plugin - e.g. Wclipse Word-Wrap [http://ahtik.com/eclipse-update/ Update site] [http://ahtik.com/blog/projects/eclipse-word-wrap/ Web site].
+* <nowiki>[recommended]</nowiki> A word wrap plugin - e.g. Eclipse Word-Wrap [http://ahtik.com/eclipse-update/ Update site] [http://ahtik.com/blog/projects/eclipse-word-wrap/ Web site].
 ** This is handy (especially for non-source files) until Eclipse solves the problem.
 * <nowiki>[optional]</nowiki> ObjectAid - for viewing and creating UML diagrams [http://www.objectaid.com/update Update site] [http://www.objectaid.com/installation Web page].
-* <nowiki>[optional]</nowiki> The ADT plugin for Eclipse, for contributors to the tATAmI-Android project [https://dl-ssl.google.com/android/eclipse/ Update site][http://developer.android.com/tools/sdk/eclipse-adt.html Web page].
 * <nowiki>[recommended]</nowiki> Git (for functionality not covered yet by EGit and used in some script files). Get Git from [http://git-scm.com/downloads the official site]. Install Git so that it can be run from the command prompt. If on Windows, install with the option 'Checkout Windows-style, commit Unix style line endings'.
 
 
@@ -52,6 +51,8 @@ Before making the configurations, be sure to have restarted Eclipse after the in
 
 
 === Copyright Wizard ===
+
+* '''NOTE''' Normally, the Project should already be set up regarding copyright.
 
 * Configure in Eclipse Preferences -> General -> Copyright:
 ** Add -> Choose a label
