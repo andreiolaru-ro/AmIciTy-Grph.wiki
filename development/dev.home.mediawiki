@@ -16,7 +16,7 @@ You should have received a copy of the GNU General Public License along with AmI
 This page is the main starting point for contributors that will develop in the project.
 
 
-Before you start, take some time to configure you environment. See the instructions [https://github.com/andreiolaru-ro/net.xqhs/wiki/dev.before-you-start here] (on the <tt>net.xqhs</tt> wiki).
+'''Before you start''', take some time to configure you environment. See the instructions [https://github.com/andreiolaru-ro/net.xqhs/wiki/dev.before-you-start here] (on the <tt>net.xqhs</tt> wiki).
 
 While you develop, don't forget the rules. It's just '''10 rules'''. One page. It's [https://github.com/andreiolaru-ro/net.xqhs/wiki/dev.rules-and-code-style here] (on the <tt>net.xqhs</tt> wiki).
 
