@@ -1,5 +1,16 @@
 
+== Meetings ==
 
+=== Meeting 04.03.14 ===
+
+* TODOs
+** Aplicație inițială pentru afișare de grafuri/subgrafuri (net.xqhs.Graphs.graph.Graph)
+** Layout graph din Jung (ca layout inițial pentru noduri)
+** Desenare cu etichete în nod, respective pe edge (în cel mai mare spațiu dintre două intersecții)
+*** pe PC (Java FX)
+*** pe Android
+** (mai târziu) manipulare noduri cu drag simplu (click stânga) (nu hold&drag)
+** status pe '''13 martie'''
 
 == Target ==
 
