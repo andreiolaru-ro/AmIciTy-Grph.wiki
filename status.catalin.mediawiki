@@ -1,4 +1,3 @@
-
 == Meetings ==
 
 === Meeting 04.03.14 ===
@@ -26,3 +25,5 @@ Una din inițiativele de cercetare ale laboratorului AIMAS din cadrul Facultăț
 # articol MONET 2012 (mai ales secțiunea 4.3)
 # articol SYNASC 2013
 # slides SYNASC 2013
+
+Intervale meetings: joi: < 14:00; > 16:00; luni: < 14:00; > 16:00; marți: 12-13/13-14; miercuri: 12-13/13-14
