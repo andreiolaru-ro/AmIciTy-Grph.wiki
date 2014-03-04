@@ -1,0 +1,17 @@
+
+
+
+== Target ==
+
+* '''Titlu:''' Using context graphs to help users in their daily activities
+
+Una din inițiativele de cercetare ale laboratorului AIMAS din cadrul Facultății de Automatică și Calculatoare este reprezentarea contextului unui utilizator folosind grafuri și detectarea stării unui utilizator prin matching de grafuri. Tema proiectului este dezvoltarea unei aplicații care permite unui utilizator editarea grafului său de context și care, pe baza unor grafuri de context pre­existente, detectează situația curentă și propune acțiunea potrivită. Aplicația va avea o versiune pentru PC și o versiune pentru o platformă mobilă (Android).
+
+
+== Resurse ==
+
+# articol SCPE 2010
+# slides IsAmI 2011 (conținut asemănător cu SCPE 2010)
+# articol MONET 2012 (mai ales secțiunea 4.3)
+# articol SYNASC 2013
+# slides SYNASC 2013
