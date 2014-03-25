@@ -16,6 +16,7 @@
 *** editare etichete prin click
 *** control compatibil cu modul de lucru pe touchscreen
 
+next meeting: marți 1 aprilie 11.55
 
 === Progress update 25.03.14 ===
 * Done so far
