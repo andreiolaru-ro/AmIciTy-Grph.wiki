@@ -2,7 +2,7 @@
 
 === Progress update 25.03.14 ===
 * Done so far
-** Aplicație inițială PC pentru afișare grafuri (fără net.hqhs)
+** Aplicație inițială PC pentru afișare grafuri (fără net.xqhs)
 ** Layout static + adăugare de noduri și edges
 ** Android: hello world app.
 
