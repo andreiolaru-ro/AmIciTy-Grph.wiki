@@ -1,5 +1,22 @@
 == Meetings ==
 
+=== Meeting 25.03.14 ===
+* TODOs
+** 2 proiecte în repository: -PC și -Android
+** pachete comune în cele două proiecte (sau 3 proiecte c unul fiind partea comună)
+** nume pachete: amicity.graphs .pc/.android/.core(common)
+** main
+*** integrare net.xqhs.graphs
+*** independență de swing / portare pe Android / renderer pe Android
+** interfață
+*** graf directed (net.xqhs.graphs oricum este directed)
+*** muchiile să fie directed by default
+*** editare etichete de muchii "in-line"
+*** cancel nu generează vertex
+*** editare etichete prin click
+*** control compatibil cu modul de lucru pe touchscreen
+
+
 === Progress update 25.03.14 ===
 * Done so far
 ** Aplicație inițială PC pentru afișare grafuri (fără net.xqhs)
