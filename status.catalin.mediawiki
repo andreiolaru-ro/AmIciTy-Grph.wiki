@@ -11,6 +11,12 @@
 ** (mai târziu) manipulare noduri cu drag simplu (click stânga) (nu hold&drag)
 ** status pe '''13 martie'''
 
+=== Progress update 25.03.14 ===
+* Done so far
+** Aplicație inițială PC pentru afișare grafuri (fără net.hqhs)
+** Layout static + adăugare de noduri și edges
+** Android: hello world app.
+
 == Target ==
 
 * '''Titlu:''' Using context graphs to help users in their daily activities
