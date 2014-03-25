@@ -49,4 +49,4 @@ Una din inițiativele de cercetare ale laboratorului AIMAS din cadrul Facultăț
 # articol SYNASC 2013
 # slides SYNASC 2013
 
-Intervale meetings: joi: &lt; 14:00; &gt; 16:00; luni: &lt; 14:00; &gt; 16:00; marți: 12-13/13-14; miercuri: 12-13/13-14
+Intervale meetings: joi: &lt; 14:00; &gt; 16:00; luni: &lt; 14:00; &gt; 16:00; marți: &gt; 10; miercuri: &gt; 14
