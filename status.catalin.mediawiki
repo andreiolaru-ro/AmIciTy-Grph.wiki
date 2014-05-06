@@ -1,5 +1,8 @@
 == Meetings ==
 
+=== Meeting 06.05.14 ===
+
+
 === Meeting 25.03.14 ===
 * TODOs
 ** 2 proiecte în repository: -PC și -Android
