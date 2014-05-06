@@ -3,12 +3,15 @@
 === Meeting 06.05.14 ===
 
 *TODOs
+** concentrare pe interfață
 ** others
 *** pentru fișiere comune (cu atenție că importer va suprascrie fără atenționare): [1]
+**** de văzut utilizare proprietate derived din Eclipse pentru evitarea editării fișierelor acolo unde trebuie doar să ajungă copiate
 *** de încercat cu două entries de JRE (pentru PC: org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/jre6)
 
 
-[1] exemplu din alt proiect, script de pus în proiectul Android<nowiki>
+
+[1] exemplu din alt proiect, script de pus în proiectul Android<pre>
 <project default="import">
 	<!-- the directory where the project is, relative to the parent of the current 
 		project -->
@@ -36,7 +39,7 @@
 
 	<target name="import" depends="tATAmI-PC" />
 </project>
-</nowiki>
+</pre>
 
 === Meeting 25.03.14 ===
 * TODOs
