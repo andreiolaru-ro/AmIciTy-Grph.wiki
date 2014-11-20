@@ -14,13 +14,15 @@ You should have received a copy of the GNU General Public License along with AmI
 
 == About this project ==
 
-Part of the AmIciTy initiative, this project attemps to create a framework using graphs for context-aware, user-friendly applications. 
+Part of the [http://aimas.cs.pub.ro/amicity AmIciTy] initiative, this project attemps to create a framework using graphs for context-aware, user-friendly applications.
+
+Related AmIciTy directions are [http://aimas.cs.pub.ro/amicity/#Graph AmIciTy:Graph] and [http://aimas.cs.pub.ro/amicity/#Ctx AmIciTy:Ctx].
 
 
 == Project progress ==
 
 * [[status.changelog | changelog]] for the project.
-* [[status.catalin | Progress Cătălin B.]]
+* [[status.meetings.catalin | Progress Cătălin B.]]
 
 
 == Development ==
