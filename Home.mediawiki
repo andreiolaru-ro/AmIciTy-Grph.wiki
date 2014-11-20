@@ -20,8 +20,6 @@ Part of the AmIciTy initiative, this project attemps to create a framework using
 == Project progress ==
 
 * [[status.changelog | changelog]] for the project.
-* [[status.project-plan | future developments of the project]]
-
 * [[status.catalin | Progress Cătălin B.]]
 
 
