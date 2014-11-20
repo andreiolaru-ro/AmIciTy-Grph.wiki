@@ -1,5 +1,39 @@
 == Meetings ==
 
+=== Meeting 20.11.14 ===
+
+==== :zap: Target cercetare semestrul 1 ====
+
+* rezolvat varii buguri
+* highlighting edges + vertices în CG la selectare match
+* rezolvat probleme JRE -> împreună
+* la selectare match, switching între prezentare în layoutul grafului sau în layoutul pattern-ului
+** + highlight missing part
+* slider pentru k
+* încarcare pachet / 'bibliotecă' grafuri
+** o bibliotecă este un graf de forma [library (-graph-> nume-fișier-graph) (-pattern-> nume-fișier-pattern1) ...]
+* utilizare descriere grafuri:
+** o descriere este atașată unui graf și poate conține (dacă graful este un pattern) semne de întrebare cu index (i.e. ?#2). La afișarea descrierii unui match, se vor înlocui semnele de întrebare cu eticheta nodului corespunzător din graf.
+** E.g. Patternul <code>[?#1 has CPU ?#3 | ?#1 (-isa-> ?#2 -isa-> Machine) -has-> ?#3 -isa-> CPU]</code>, va fi afișat ca '?#1 has CPU ?#3'; un match al acestui pattern, unde ?#1 este legat la nodul 'M1', va fi afișat ca 'M1 has CPU ?#3'
+** în viitor, nodurile necunoscute ar putea avea și un nume. E.g. ?#2 are numele 'Who?'. Acest nume poate fi dat muchiei care leagă nodul match-ului de pattern cu nodul care a fost matchuit.
+
+==== :zap: Sticky: Target & Goals cercetare master ====
+
+* aplicație
+** editor:
+*** integrare în alte aplicații (modularizare)
+*** selecție semi-inteligentă a subgrafului vizualizat
+** scenarii de utilizare [realiste] mai mari
+** portare pe Android
+
+* teoretic
+** abstractizare de pattern ca un singur nod
+*** reprezentare textuală
+*** reprezentare grafică
+** învățarea patter-nurilor
+** obținere grafuri din activitatea utilizatorului
+
+
 === Meeting 06.05.14 ===
 
 *TODOs
@@ -76,7 +110,7 @@ next meeting: marți 1 aprilie 11.55
 ** (mai târziu) manipulare noduri cu drag simplu (click stânga) (nu hold&drag)
 ** status pe '''13 martie'''
 
-== Target ==
+== Target Diplomă ==
 
 * '''Titlu:''' Using context graphs to help users in their daily activities
 
