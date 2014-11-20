@@ -22,7 +22,7 @@ Related AmIciTy directions are [http://aimas.cs.pub.ro/amicity/#Graph AmIciTy:Gr
 == Project progress ==
 
 * [[status.changelog | changelog]] for the project.
-* [[status.meetings.catalin | Progress Cătălin B.]]
+* [[status.meetings.catalin | Meetings Cătălin B.]]
 
 
 == Development ==
