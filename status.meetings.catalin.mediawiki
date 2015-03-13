@@ -4,15 +4,19 @@
 ** editor:
 *** integrare în alte aplicații (modularizare)
 *** selecție semi-inteligentă a subgrafului vizualizat
-** scenarii de utilizare [realiste] mai mari
 ** portare pe Android
+** integrare cu tATAmI
 
-* teoretic
+* teoretic -- învățare
+** învățarea patter-nurilor / timelines / obținere grafuri din activitatea utilizatorului
+*** din datasets
+** scenarii de utilizare [realiste] mai mari
+
+* teoretic -- reprezentare
+** timelines
 ** abstractizare de pattern ca un singur nod
 *** reprezentare textuală
 *** reprezentare grafică
-** învățarea patter-nurilor
-** obținere grafuri din activitatea utilizatorului
 
 == Meetings ==
 
