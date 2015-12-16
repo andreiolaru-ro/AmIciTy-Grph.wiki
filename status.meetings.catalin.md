@@ -1,4 +1,13 @@
-## :zap: Sticky: Target & Goals cercetare master
+## :zap: Sticky: Target & Goals master research (II)
+
+* integrate application into tATAmI
+ * from the interface of a tATAmI agent, I can open a window to view the agent's graphs, patterns, matches, and edit the graph and patterns
+* integrate changes / improve the Graphs library
+ * integrate this into tATAmI as the CognitiveComponent
+  * some implementation already exists in [tATAmI-2/master](https://github.com/tATAmI-Project/tATAmI-PC/tree/tATAmI-2/master) in the package `core.agent.kb` (for a working version of the code, see [this branch](https://github.com/tATAmI-Project/tATAmI-PC/tree/tATAmI-3A/emma)
+  
+
+## Target & Goals cercetare master
 
 * aplicație
  * editor:
