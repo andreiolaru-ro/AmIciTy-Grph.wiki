@@ -1,4 +1,21 @@
-## :zap: Sticky: Target & Goals master research (II)
+## :zap: Sticky: Goals disertație
+
+* full integration of CG-Edit with the tATAmI platform -- controls to open various parts of the the visualizer (CG, patterns, matches), two-way real-time update, other features that make it a usable manner to manage the agents' KB
+* performance evaluation of graph matching, qualitative evaluation of the usefulness of CGEdit in managing the agents' KB
+ * development and implementation of testing scenarios (stress testing)
+* ideally: Android deployment (together with Cosmin Mihai)
+
+* Thesis will contain:
+ * an introduction into tATAmI and how we want it to be a competitive agent deployment platform
+ * a comprehensive state of the art in the field of software agent KB management, in various MAS development/deployment platforms -> how it is done, what difficulties there are, how it can be visualized in real-time
+ * a detailed description of the pre-existing implementation of graphs, the graph matching tools, and the way in which tATAmI manages agents' knowledge (diagrams, examples, etc)
+ * a detailed description of the structure and implementation of CGEdit and how it is integrated in tATAmI
+ * a chapter describing how context patterns may be learned (activity done in semester 2 of first year).
+
+* It is a Research subject because it advances the field of MAS engineering by providing tATAmI with a means to efficiently and effectively visualizing and managing the agents' knowledge.
+
+
+## Target & Goals master research (II)
 
 * integrate application into tATAmI
  * from the interface of a tATAmI agent, I can open a window to view the agent's graphs, patterns, matches, and edit the graph and patterns
