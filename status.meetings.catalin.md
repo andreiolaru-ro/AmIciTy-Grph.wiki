@@ -10,6 +10,7 @@
  * a comprehensive state of the art in the field of software agent KB management, in various MAS development/deployment platforms -> how it is done, what difficulties there are, how it can be visualized in real-time
  * a detailed description of the pre-existing implementation of graphs, the graph matching tools, and the way in which tATAmI manages agents' knowledge (diagrams, examples, etc)
  * a detailed description of the structure and implementation of CGEdit and how it is integrated in tATAmI
+ * many graphs and tables demonstrating the performance of the implementation, ideally with something to compare against
  * a chapter describing how context patterns may be learned (activity done in semester 2 of first year).
 
 * It is a Research subject because it advances the field of MAS engineering by providing tATAmI with a means to efficiently and effectively visualizing and managing the agents' knowledge.
